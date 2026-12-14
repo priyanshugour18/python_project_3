@@ -1,8 +1,8 @@
 #Q.5  CREATE AN ATM WITHDRAWAL PROGRAM THAT CHECKS BALANCE AND WITHDRAWAL AMOUNT.
 
 
-balance = 10000
-amount = int(input("Enter withdrawal amount: "))
+balance = float(input("Enter Balance amount: "))
+amount = float(input("Enter withdrawal amount: "))
 
 if amount <= 0:
     print("invalid amount")
@@ -14,4 +14,4 @@ elif amount <= balance:
 
 
 else:
-   print("influence balance")
+   print("insufficient balance")
